@@ -1,0 +1,473 @@
+---
+description: Living Design component inventory — name, category, import path, one-line intent
+globs:
+alwaysApply: true
+---
+# Living Design Component Index
+
+Use this index to discover what this kit gives you. **Before using anything here**, either:
+
+- **Run** `node scripts/ld/cli.mjs show <Name>` — works from any working directory, needs no install.
+- **Read** `reference/<category>/<dir>/<Name>.md` using the exact `docPath` in `components.json`. Component docs live under `reference/components/`, pattern docs under `reference/patterns/`, and utility docs under `reference/utils/`.
+
+Documentation and asset metadata in `reference/` work before npm install. Runtime code comes from `@walmart/ld-kit`; no library source is copied into this app.
+
+Searching by intent beats scanning this list: `node scripts/ld/cli.mjs search <keywords>` ranks over rule sections, components and utilities at once.
+
+Use the public import path listed below, never a relative path into the documentation tree.
+## Components (309)
+
+- **A11yDevAssertions** — `@walmart/ld-kit` — Accessibility scanner for development: mount once at the app root behind a dev-only check
+- **Accordion** — `@walmart/ld-kit` — Stacked expandable sections (FAQs, optional details); several open at once, or single-open
+- **AccordionHeader** — `@walmart/ld-kit` — Stacked expandable sections (FAQs, optional details); several open at once, or single-open
+- **AccordionItem** — `@walmart/ld-kit` — Stacked expandable sections (FAQs, optional details); several open at once, or single-open
+- **AccordionPanel** — `@walmart/ld-kit` — Stacked expandable sections (FAQs, optional details); several open at once, or single-open
+- **ActionGroup** — `@walmart/ld-kit` — Primary/secondary (optional tertiary) action pair, fixed layout. For button rows, use ButtonGroup
+- **ActionTile** — `@walmart/ld-kit` — Selectable icon + title tile for action/choice grids (variant sets layout, selected sets pressed)
+- **AgentFramework** — `@walmart/ld-kit` — Floating work-surface card beside an agent chat (header, scrollable body, optional footer)
+- **AgentResponse** — `@walmart/ld-kit` — Agent chat turn — avatar, name, reply or streaming placeholder, optional link/timestamp/feedback
+- **Alert** — `@walmart/ld-kit` — Deprecated: use Notice. A status message bar (success, info, warning, error) with an action link
+- **AlertDialog** — `@walmart/ld-kit` — A dialog that blocks the screen until people confirm or cancel an urgent decision
+- **AlertDialogAction** — `@walmart/ld-kit` — A dialog that blocks the screen until people confirm or cancel an urgent decision
+- **AlertDialogCancel** — `@walmart/ld-kit` — A dialog that blocks the screen until people confirm or cancel an urgent decision
+- **AlertDialogContent** — `@walmart/ld-kit` — A dialog that blocks the screen until people confirm or cancel an urgent decision
+- **AlertDialogTrigger** — `@walmart/ld-kit` — A dialog that blocks the screen until people confirm or cancel an urgent decision
+- **AreaChart** — `@walmart/ld-kit` — Area chart — a trend over time read as magnitude from zero
+- **AspectRatio** — `@walmart/ld-kit` — Layout primitive locking children to a fixed width/height ratio (e.g. ratio={16/9})
+- **AttachmentTile** — `@walmart/ld-kit` — Removable file/image chip — icon variant (pictogram + text) or image (thumbnail); wire onRemove
+- **Attribute** — `@walmart/ld-kit` — Icon + label pill with size/color variants, optional comparison label (pass iconLabel for meaning)
+- **Avatar** — `@walmart/ld-kit` — Avatar — who someone is: photo, initials or icon, with an optional badge or clock indicator
+- **AvatarButton** — `@walmart/ld-kit` — Avatar — who someone is: photo, initials or icon, with an optional badge or clock indicator
+- **AvatarFallback** — `@walmart/ld-kit` — Avatar — who someone is: photo, initials or icon, with an optional badge or clock indicator
+- **AvatarImage** — `@walmart/ld-kit` — Avatar — who someone is: photo, initials or icon, with an optional badge or clock indicator
+- **Badge** — `@walmart/ld-kit` — Status overlay on a host's corner: presence dot, count, short label (e.g. "NEW") or Mark shape
+- **Banner** — `@walmart/ld-kit` — Page-wide message at the top of the page: info, success, warning or error, with actions
+- **BasicBanner** — `@walmart/ld-kit` — Compact banner for a value proposition or branded message, in default, brand and inverse variants
+- **Body** — `@walmart/ld-kit` — Body copy and supporting descriptions (levels 1–3)
+- **BottomNav** — `@walmart/ld-kit` — Mobile-web bottom navigation bar
+- **BottomSheet** — `@walmart/ld-kit` — Bottom modal sheet for a short task or decision; partial or full height, optional swipe to dismiss
+- **Breadcrumb** — `@walmart/ld-kit` — Path from broadest parent to current page, above the title, for pages more than two levels deep
+- **BreadcrumbItem** — `@walmart/ld-kit` — Deprecated: one breadcrumb entry; pass Breadcrumb crumbs instead
+- **Button** — `@walmart/ld-kit` — Labelled action button: primary, secondary, tertiary, quaternary, destructive or inverse emphasis
+- **ButtonGroup** — `@walmart/ld-kit` — Related action row (children must be Buttons). For primary/secondary action pairs, see ActionGroup.
+- **ButtonToggle** — `@walmart/ld-kit` — Disclosure/next button with trailing chevron (isOpen sets aria-expanded) and optional +N count
+- **Callout** — `@walmart/ld-kit` — Anchored onboarding callout that points at a control, with steps, actions and dismiss
+- **CalloutLink** — `@walmart/ld-kit` — Anchored onboarding callout that points at a control, with steps, actions and dismiss
+- **Caption** — `@walmart/ld-kit` — Semantic LD4 type: Headline, Title, Label, and Body (Heading, Caption, Display are deprecated)
+- **Card** — `@walmart/ld-kit` — Static container for related content, media and actions; standard, horizontal, background or custom
+- **CardActions** — `@walmart/ld-kit` — Card action footer: at most two actions, one primary, filling the row 8px apart
+- **CardContent** — `@walmart/ld-kit` — Card body slot
+- **CardHeader** — `@walmart/ld-kit` — Card title row: Title text style, optional leading icon and capped trailing content
+- **CardMedia** — `@walmart/ld-kit` — Card media slot (image/video), inset or flush, cropped to 16:9, 4:3 or 1:1
+- **Carousel** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselContent** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselHeaderNext** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselHeaderPrevious** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselItem** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselNext** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselPagination** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselPrevious** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselProgressBar** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CarouselSection** — `@walmart/ld-kit` — Scrolling row of slots; presets item-tile, link-tile-row, card-row and ads; Grid's sibling
+- **CategoryNav** — `@walmart/ld-kit` — Category browse strip: at 900px and wider, overflow moves into a More menu; narrower, it scrolls
+- **Checkbox** — `@walmart/ld-kit` — Multi-select choice (group with FormGroup; brand or neutral)
+- **Chip** — `@walmart/ld-kit` — Selection chip that toggles or picks one visible option (neutral/brand); not for filter triggers
+- **ChipGroup** — `@walmart/ld-kit` — Wrapping row of related selection chips: multi-select toggles (for one-of-many use SegmentedControl)
+- **ClusteredColumnChart** — `@walmart/ld-kit` — Clustered column chart — two to four series compared side by side across categories
+- **Collapse** — `@walmart/ld-kit` — Expand / collapse inline content
+- **Collapsible** — `@walmart/ld-kit` — Headless expand/collapse primitive (Collapsible + Trigger + Content); open state only, no styling
+- **CollapsibleContent** — `@walmart/ld-kit` — Headless expand/collapse primitive (Collapsible + Trigger + Content); open state only, no styling
+- **CollapsibleTrigger** — `@walmart/ld-kit` — Headless expand/collapse primitive (Collapsible + Trigger + Content); open state only, no styling
+- **ColumnChart** — `@walmart/ld-kit` — Column chart — one measure compared across categories (a bar chart)
+- **Command** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandDialog** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandEmpty** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandGroup** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandInput** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandItem** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandList** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandSeparator** — `@walmart/ld-kit` — Cmd-K command palette
+- **CommandShortcut** — `@walmart/ld-kit` — Cmd-K command palette
+- **Container** — `@walmart/ld-kit` — Centres page content up to 1660px wide, with side padding that grows from 1200px
+- **ContentCard** — `@walmart/ld-kit` — Deprecated: use Card (compose CardMedia, CardHeader, CardContent, CardActions)
+- **ContextMenu** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuCheckboxItem** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuContent** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuItem** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuLabel** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuRadioGroup** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuRadioItem** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuSeparator** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuShortcut** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuSub** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuSubContent** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuSubTrigger** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **ContextMenuTrigger** — `@walmart/ld-kit` — Right-click menu — thin wrapper over SelectDropdown with the full ContextMenu* item set
+- **CountryCodePhoneInput** — `@walmart/ld-kit` — Phone field with a country-code selector opening CountrySelectBottomSheet; onChange = phone string
+- **CountrySelectBottomSheet** — `@walmart/ld-kit` — Bottom sheet where people pick one country from a list and confirm
+- **CountrySelectDropdown** — `@walmart/ld-kit` — Dropdown to pick one or several countries, with search and keyboard support
+- **CountrySelectGroup** — `@walmart/ld-kit` — Radio-list country picker with flags, optional dial codes. For mobile, use CountrySelectBottomSheet
+- **DataTableBulkActions** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCell** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCellActions** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCellBulkEditTextArea** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCellInlineEditTextArea** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCellSelect** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableCellStatus** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableConfigPanel** — `@walmart/ld-kit` — Deprecated: use Panel. A side panel to show, hide, pin and reorder the columns of a table
+- **DataTableHeaderSelect** — `@walmart/ld-kit` — Rows and columns of related data, with sorting, row selection, bulk actions and in-cell editing
+- **DataTableTitle** — `@walmart/ld-kit` — Header bar above a DataTable — title with optional subtitle and right-aligned actions slot
+- **DateField** — `@walmart/ld-kit` — Single-line field for typing a date in a set format, with the format checked on blur
+- **DatePicker** — `@walmart/ld-kit` — Calendar-style date selector
+- **DateRangePicker** — `@walmart/ld-kit` — Paired calendars plus mm/dd/yyyy inputs and Cancel/Apply for picking a {from,to} date range
+- **Disclosure** — `@walmart/ld-kit` — Single expandable row that shows or hides optional detail under a header; use Accordion for 2+ rows
+- **Display** — `@walmart/ld-kit` — Semantic LD4 type: Headline, Title, Label, and Body (Heading, Caption, Display are deprecated)
+- **Divider** — `@walmart/ld-kit` — Line between groups after background and spacing; strong on bg-secondary; resizable panel handle
+- **DoughnutChart** — `@walmart/ld-kit` — Doughnut (donut) chart — parts of one whole with the total's hole in the middle
+- **FAB** — `@walmart/ld-kit` — Floating action button pinned bottom-right for the main action or an AI agent entry point
+- **Feedback** — `@walmart/ld-kit` — Thumbs up/down rating of an agent response, with confirmation and Share-more (value + onChange)
+- **FilterChip** — `@walmart/ld-kit` — Filter trigger chip: opens a filter dropdown, sheet or panel (neutral/brand, applied count)
+- **Flag** — `@walmart/ld-kit` — Colored label pill for promo, savings, urgency, social-proof or delivery messages on an item
+- **FloatingButton** — `@walmart/ld-kit` — Icon-only floating action button (aria-label required, TS-enforced)
+- **FluentCombobox** — `@walmart/ld-kit` — Searchable single-select combobox, Fluent style (needs label or a11yLabelledBy); LD style: Combobox
+- **FluentMenu** — `@walmart/ld-kit` — Compound dropdown menu (Trigger/List/Item/Divider) with keyboard focus management (controlled open)
+- **FluentMenuDivider** — `@walmart/ld-kit` — Compound dropdown menu (Trigger/List/Item/Divider) with keyboard focus management (controlled open)
+- **FluentMenuItem** — `@walmart/ld-kit` — Compound dropdown menu (Trigger/List/Item/Divider) with keyboard focus management (controlled open)
+- **FluentMenuList** — `@walmart/ld-kit` — Compound dropdown menu (Trigger/List/Item/Divider) with keyboard focus management (controlled open)
+- **FluentMenuTrigger** — `@walmart/ld-kit` — Compound dropdown menu (Trigger/List/Item/Divider) with keyboard focus management (controlled open)
+- **FocusLock** — `@walmart/ld-kit`
+- **FocusTrap** — `@walmart/ld-kit` — Keep keyboard focus inside a modal-like surface, and return it to the trigger when it closes
+- **FormGroup** — `@walmart/ld-kit` — Group related form controls under a shared label
+- **Grid** — `@walmart/ld-kit` — 12-column layout (set hasGutter) or equal items per row with presets; Carousel's sibling
+- **GridColumn** — `@walmart/ld-kit` — Grid column (always set sm/md/lg breakpoints)
+- **HeaderInstructional** — `@walmart/ld-kit` — Deprecated: use SectionHeader with a link or forward button as its trailing action
+- **HeaderSection** — `@walmart/ld-kit` — Deprecated: use SectionHeader. A section heading with a count, a description and an action
+- **HeaderWidget** — `@walmart/ld-kit` — Deprecated: use SectionHeader (show an error state above or below it)
+- **Heading** — `@walmart/ld-kit` — Semantic LD4 type: Headline, Title, Label, and Body (Heading, Caption, Display are deprecated)
+- **Headline** — `@walmart/ld-kit` — Page and section headings (levels 1–3; use as=h1..h6; never skip levels)
+- **HeartView** — `@walmart/ld-kit` — Favorite toggle indicator
+- **HighlightText** — `@walmart/ld-kit` — Renders text with the case-insensitive query match un-bolded, the rest bold (typeahead convention)
+- **IconButton** — `@walmart/ld-kit` — Icon-only button for one compact action, such as search, close or edit (requires a11yLabel)
+- **IconSelector** — `@walmart/ld-kit` — On/off toggle as a paired icon set (outline/filled); announces as a switch (a11yLabel required)
+- **Image** — `@walmart/ld-kit` — LD-wrapped img with mandatory alt or unsafeDecorative
+- **Label** — `@walmart/ld-kit` — Emphasized labels, CTAs, product names, and badges (levels 1–3)
+- **LanguageSelector** — `@walmart/ld-kit` — Circular flag dropdown for switching locales (controlled value/onChange)
+- **LineChart** — `@walmart/ld-kit` — Line chart — a measure changing over time; the default for a trend
+- **LineClamp** — `@walmart/ld-kit` — Limits text to a set number of lines
+- **Link** — `@walmart/ld-kit` — Text link for inline or standalone navigation to another page or site
+- **LinkButton** — `@walmart/ld-kit` — Link styled as a button
+- **LocationBreadcrumb** — `@walmart/ld-kit` — Deprecated: use Breadcrumb. A path of places with an item count at the end
+- **MagicBorder** — `@walmart/ld-kit` — Angular gradient border that marks content as AI-generated or AI-assisted
+- **MagicBox** — `@walmart/ld-kit` — Gradient-bordered box that marks an AI-assisted area and shows when the AI is working
+- **MagicFill** — `@walmart/ld-kit` — Solid diagonal gradient background that marks a surface as made by an AI agent
+- **MagicSurface** — `@walmart/ld-kit` — Still dual-radial gradient background for cards and panels holding AI-assisted content
+- **MagicText** — `@walmart/ld-kit` — Flat or gradient text color that marks a word or phrase as AI-generated or AI-assisted
+- **Mark** — `@walmart/ld-kit` — Compact semantic status indicator (info/success/warning/attention/AI)
+- **Masthead** — `@walmart/ld-kit` — PX top-of-app header bar (logo/name, three slots, opt-in Bell/Help/Account). For retail, use Header
+- **Menu** — `@walmart/ld-kit` — Triggered action menu
+- **Menubar** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarCheckboxItem** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarContent** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarGroup** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarItem** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarLabel** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarMenu** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarPortal** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarRadioGroup** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarRadioItem** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarSeparator** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarShortcut** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarSub** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarSubContent** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarSubTrigger** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenubarTrigger** — `@walmart/ld-kit` — Desktop menubar (File/Edit/View) with menus, submenus, checkbox/radio items and shortcuts (compound)
+- **MenuBreadcrumbItem** — `@walmart/ld-kit` — Triggered action menu
+- **MenuDescriptionItem** — `@walmart/ld-kit` — Triggered action menu
+- **MenuEditItem** — `@walmart/ld-kit` — Triggered action menu
+- **MenuInfoItem** — `@walmart/ld-kit` — Triggered action menu
+- **MenuItem** — `@walmart/ld-kit` — Menu entry
+- **MenuNote** — `@walmart/ld-kit` — Triggered action menu
+- **MenuSectionTitle** — `@walmart/ld-kit` — Triggered action menu
+- **MenuSectionTitleAccordion** — `@walmart/ld-kit` — Triggered action menu
+- **MenuSubMenu** — `@walmart/ld-kit` — Triggered action menu
+- **Metric** — `@walmart/ld-kit` — Compact value readout with optional trend mark (arrow/triangle); compose labels around it for a KPI
+- **MetricGroup** — `@walmart/ld-kit` — Two or three Metric components side-by-side with vertical dividers. For a single KPI, use Metric
+- **Modal** — `@walmart/ld-kit` — Centered modal dialog (controlled isOpen) for a short blocking decision, confirmation or edit
+- **NavSideWeb** — `@walmart/ld-kit` — Left-side app navigation: grouped destinations, one nested level, collapsible to an icon rail
+- **NavSideWebControl** — `@walmart/ld-kit` — Left-side app navigation: grouped destinations, one nested level, collapsible to an icon rail
+- **NavSideWebHeading** — `@walmart/ld-kit` — Left-side app navigation: grouped destinations, one nested level, collapsible to an icon rail
+- **NavSideWebItem** — `@walmart/ld-kit` — Left-side app navigation: grouped destinations, one nested level, collapsible to an icon rail
+- **NavTab** — `@walmart/ld-kit` — Tab strip above the content it switches: in-page panels (tablist) or links to sibling pages
+- **NavTabItem** — `@walmart/ld-kit` — Tab strip above the content it switches: in-page panels (tablist) or links to sibling pages
+- **Notice** — `@walmart/ld-kit` — Page, section or item message: info, success, warning or error, subtle or strong, with actions
+- **Nudge** — `@walmart/ld-kit` — Dismissible tip, follow-up or opt-in offer with an icon and actions that never blocks the task
+- **OfferBadge** — `@walmart/ld-kit` — Savings/offer badge for item tiles — selectable cashback offer or applied discount
+- **Page** — `@walmart/ld-kit` — Page shell (main landmark, single h1, skip link). Exactly ONE Page per app; never nest Pages.
+- **PageHeader** — `@walmart/ld-kit` — Full-bleed page header (eyebrow, h1 title, optional description); drop headingLevel under an h1
+- **Pagination** — `@walmart/ld-kit` — Page navigation control
+- **PaginationContent** — `@walmart/ld-kit` — Page navigation control
+- **PaginationEllipsis** — `@walmart/ld-kit` — Page navigation control
+- **PaginationItem** — `@walmart/ld-kit` — Page navigation control
+- **PaginationLink** — `@walmart/ld-kit` — Page navigation control
+- **PaginationNext** — `@walmart/ld-kit` — Page navigation control
+- **PaginationPrevious** — `@walmart/ld-kit` — Page navigation control
+- **Panel** — `@walmart/ld-kit` — Side-drawer modal overlay (controlled isOpen) for filters, detail views and side forms
+- **PieChart** — `@walmart/ld-kit` — Pie chart — parts of one whole, felt at a single glance (five slices or fewer)
+- **Popover** — `@walmart/ld-kit` — Contextual content anchored to a trigger, in eight positions, with an optional nubbin
+- **PrimarySection** — `@walmart/ld-kit` — Titled block of page content in three levels
+- **ProcessingTrace** — `@walmart/ld-kit` — Collapsible AI agent run trace with status pill and body cards (Reasoning, TaskPlan, Sources, etc.)
+- **ProgressIndicator** — `@walmart/ld-kit` — Bar for known progress in info, success, warning or error, plus a category layout with values
+- **ProgressTracker** — `@walmart/ld-kit` — Row of steps showing where someone is in a multi-step flow, in info, success, warning or error
+- **ProgressTrackerItem** — `@walmart/ld-kit` — Row of steps showing where someone is in a multi-step flow, in info, success, warning or error
+- **PromptComposer** — `@walmart/ld-kit` — AI agent chat input: attachments, dictation, slash/mention triggers, char counter, generate/stop
+- **PromptComposerDisclaimer** — `@walmart/ld-kit` — AI agent chat input: attachments, dictation, slash/mention triggers, char counter, generate/stop
+- **PromptComposerSuggestions** — `@walmart/ld-kit` — AI agent chat input: attachments, dictation, slash/mention triggers, char counter, generate/stop
+- **PxLabel** — `@walmart/ld-kit` — PX form label primitive (disabled via data-disabled). For core form labels, use FormLabel
+- **QuantityStepper** — `@walmart/ld-kit` — Increment/decrement stepper (onChange = absolute count)
+- **Radio** — `@walmart/ld-kit` — Single-select choice among mutually exclusive options (shared name; FormGroup; brand or neutral)
+- **Rating** — `@walmart/ld-kit` — Star rating display or interactive input (half-star display, one-decimal score; whole-star picker)
+- **RatingDisplay** — `@walmart/ld-kit` — Deprecated — prefer Rating type=display (or type=interactive for input)
+- **RatingStars** — `@walmart/ld-kit` — Deprecated: interactive star rating; use Rating with type="interactive" instead
+- **ResizableHandle** — `@walmart/ld-kit` — Resizable panel groups for split panes, inspector layouts and adjustable work surfaces
+- **ResizablePanel** — `@walmart/ld-kit` — Resizable panel groups for split panes, inspector layouts and adjustable work surfaces
+- **ResizablePanelGroup** — `@walmart/ld-kit` — Resizable panel groups for split panes, inspector layouts and adjustable work surfaces
+- **RichMediaSheet** — `@walmart/ld-kit` — Slot-driven bottom sheet for media-rich moments, with configurable header, surface and footer
+- **RichSnackbar** — `@walmart/ld-kit` — Brief pop-up with an icon, avatar or image, in four colours, with an action link and close
+- **RichSnackbarContainer** — `@walmart/ld-kit` — Brief pop-up with an icon, avatar or image, in four colours, with an action link and close
+- **RichTextEditor** — `@walmart/ld-kit` — Contenteditable rich-text field with formatting toolbar, helper/validation text, count; emits HTML
+- **ScatterChart** — `@walmart/ld-kit` — Scatter plot — the relationship between two measures
+- **Scrim** — `@walmart/ld-kit` — Backdrop dimming primitive for PX overlays (isOpen/isClosing). Modal/Panel already include a scrim
+- **ScrimOverlay** — `@walmart/ld-kit` — Dimming layer behind custom overlays; click/Escape dismisses. For dialogs: Modal/Panel/BottomSheet
+- **ScrollArea** — `@walmart/ld-kit` — Keyboard-focusable scrollable region with edge fades and a hideable scrollbar (pair with ScrollBar)
+- **ScrollBar** — `@walmart/ld-kit` — Keyboard-focusable scrollable region with edge fades and a hideable scrollbar (pair with ScrollBar)
+- **SearchBar** — `@walmart/ld-kit` — Deprecated: use SearchWeb. A search field with a clear button and an optional Cancel button
+- **SearchMobile** — `@walmart/ld-kit` — Mobile search field with leading search icon and optional trailing voice/barcode actions
+- **SearchWeb** — `@walmart/ld-kit` — Desktop/web search field, optionally scoped to a category
+- **SecondarySection** — `@walmart/ld-kit` — Titled block of page content in three levels
+- **SectionHeader** — `@walmart/ld-kit` — Section title with optional supporting text, tag, and one trailing action (Headline 2 by default)
+- **SegmentedControl** — `@walmart/ld-kit` — Two to five connected segments to switch between views or filters, one at a time
+- **Select** — `@walmart/ld-kit` — Single value from a predefined list via the native option list
+- **SelectCard** — `@walmart/ld-kit` — Selectable card option with built-in Checkbox (multi) or Radio (single); the whole card toggles it
+- **SelectDropdown** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownAccordionSection** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownCheckboxItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownCheckmarkItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownContent** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownDescriptionFavoriteItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownDescriptionItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownEditItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownFooter** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownLabel** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownRadioGroup** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownRadioItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSectionTitle** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSeparator** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownShortcut** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSub** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSubContent** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSubTrigger** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownSwitchItem** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SelectDropdownTrigger** — `@walmart/ld-kit` — Menu/dropdown primitive (Trigger, Content, checkbox/radio/switch/edit items); value picker: Select
+- **SidekickLogoIcon** — `@walmart/ld-kit`
+- **SideNavigation** — `@walmart/ld-kit` — Deprecated: use NavSideWeb and NavSideWebItem (href, selected, leadingIcon)
+- **SideNavigationItem** — `@walmart/ld-kit` — Deprecated: use NavSideWeb and NavSideWebItem (href, selected, leadingIcon)
+- **SignatureCapture** — `@walmart/ld-kit` — E-signature agreement block. Embed via SignatureCaptureBottomSheet or SignatureCapturePanel
+- **SignatureCaptureBottomSheet** — `@walmart/ld-kit` — SignatureCapture in a BottomSheet with Agree & sign. For a side panel, use SignatureCapturePanel
+- **SignatureCapturePanel** — `@walmart/ld-kit` — SignatureCapture in a side Panel with Agree & sign. For mobile, use SignatureCaptureBottomSheet
+- **Skeleton** — `@walmart/ld-kit` — Placeholder shapes shown while content loads, rectangle or rounded, with an optional magic shimmer
+- **SkeletonText** — `@walmart/ld-kit` — Placeholder text lines shown while text loads, with an optional magic shimmer
+- **SkylineBanner** — `@walmart/ld-kit` — One-row sponsored ad with a logo, headline, text and product image
+- **Slider** — `@walmart/ld-kit` — Draggable slider for one value or a two-handle range within bounds (brand or neutral)
+- **Slot** — `@walmart/ld-kit` — Radix-style prop-merging primitive: renders its child with Slot's props/refs (powers asChild)
+- **Sources** — `@walmart/ld-kit` — Ordered list of cited references (favicon + title + snippet) backing an agent response
+- **Sparkline** — `@walmart/ld-kit` — Sparkline — a trend as a glyph; shape without axes, for a tile or inline with text
+- **SpinButton** — `@walmart/ld-kit` — Numeric stepper input with up/down chevrons, min/max/step clamping (needs label or a11yLabelledBy)
+- **Spinner** — `@walmart/ld-kit` — Spinning indicator for loading of unknown length: dots or gradient ring, on light or dark surfaces
+- **SplitButton** — `@walmart/ld-kit` — Main action with a menu of alternatives beside it
+- **StackedColumnChart** — `@walmart/ld-kit` — Stacked column chart — what each category is made of, across categories
+- **SuggestionButton** — `@walmart/ld-kit` — Floating work-surface card beside an agent chat (header, scrollable body, optional footer)
+- **SuggestionTextLink** — `@walmart/ld-kit` — Floating work-surface card beside an agent chat (header, scrollable body, optional footer)
+- **Switch** — `@walmart/ld-kit` — Binary setting applied immediately, no save step (brand or neutral; deferred choice → Checkbox)
+- **TabNavigation** — `@walmart/ld-kit` — Deprecated: use NavTab (pass pattern="navigation" for links; NavTab defaults to tablist)
+- **TabNavigationItem** — `@walmart/ld-kit` — Deprecated: use NavTabItem. One tab in a TabNavigation row, as a button or a link
+- **Tag** — `@walmart/ld-kit` — Short text tag: category (decorative, dismissible or link), status (tone) or signal (merch flag)
+- **TagInteractive** — `@walmart/ld-kit` — Deprecated: clickable tag that dismisses or navigates; use Tag variant dismissible or link
+- **TertiarySection** — `@walmart/ld-kit` — Titled block of page content in three levels
+- **TextArea** — `@walmart/ld-kit` — Multi-line text input with label, helper or validation message, and optional character count
+- **TextField** — `@walmart/ld-kit` — Single-line text input with label, helper or validation message, optional leading/trailing content
+- **TextFieldSplit** — `@walmart/ld-kit` — Text field with a leading inline Select (e.g. country code / unit) sharing one bordered control
+- **TimerView** — `@walmart/ld-kit` — Colour-coded countdown pill for queue waits, reservations and expiring offers
+- **Title** — `@walmart/ld-kit` — List headings, menu titles, screen-level navigation labels
+- **Toggle** — `@walmart/ld-kit` — Pressable icon/text toggle with on/off state (switch semantics). For a labeled switch, use Switch
+- **ToggleGroup** — `@walmart/ld-kit` — Group of Toggle buttons with single- or multiple-selection mode (type), sharing variant/size
+- **ToggleGroupItem** — `@walmart/ld-kit` — Group of Toggle buttons with single- or multiple-selection mode (type), sharing variant/size
+- **Tooltip** — `@walmart/ld-kit` — Short hint on hover or focus for an icon or control, or a click-opened info tip with an action
+- **TraceRow** — `@walmart/ld-kit` — Collapsible AI agent run trace with status pill and body cards (Reasoning, TaskPlan, Sources, etc.)
+- **TraceTag** — `@walmart/ld-kit` — Collapsible AI agent run trace with status pill and body cards (Reasoning, TaskPlan, Sources, etc.)
+- **UploadFile** — `@walmart/ld-kit` — Drag-and-drop file upload dropzone with browse button and per-file status list (accept, maxFiles)
+- **UploadImage** — `@walmart/ld-kit` — Photo upload tiles with previews and remove actions, for review and return photos
+- **useA11yAnnouncement** _(hook)_ — `@walmart/ld-kit` — Tell screen readers about a status change with useAnnounce: polite, or assertive only when urgent
+- **useAnnounce** _(hook)_ — `@walmart/ld-kit` — Friendlier alias for `useA11yAnnouncement` with a shorter API shape.
+- **useCalendar** _(hook)_ — `@walmart/ld-kit` — Calendar-style date selector
+- **useCalendarDayUtilities** _(hook)_ — `@walmart/ld-kit` — Calendar-style date selector
+- **useDateField** _(hook)_ — `@walmart/ld-kit` — Calendar-style date selector
+- **useDescenderPadding** _(hook)_ — `@walmart/ld-kit` — Limits text to a set number of lines
+- **useLocale** _(hook)_ — `@walmart/ld-kit` — Calendar-style date selector
+- **useLocalizedFormatters** _(hook)_ — `@walmart/ld-kit` — Calendar-style date selector
+- **useLockBodyScroll** _(hook)_ — `@walmart/ld-kit`
+- **useMenuCalculatePosition** _(hook)_ — `@walmart/ld-kit` — Triggered action menu
+- **useOnKeyDown** _(hook)_ — `@walmart/ld-kit`
+- **usePointerOutside** _(hook)_ — `@walmart/ld-kit`
+- **UserResponse** — `@walmart/ld-kit` — Chat bubble for the user's message in a conversational/AI UI (agent-themed, optional attachments)
+- **useSnackbar** _(hook)_ — `@walmart/ld-kit` — Snackbars provide brief, temporary feedback about an action or system outcome without interruptin...
+- **useStableId** _(hook)_ — `@walmart/ld-kit`
+- **useWCPRichSnackbar** _(hook)_ — `@walmart/ld-kit` — Brief pop-up with an icon, avatar or image, in four colours, with an action link and close
+- **useWCPTimer** _(hook)_ — `@walmart/ld-kit` — Colour-coded countdown pill for queue waits, reservations and expiring offers
+- **VisuallyHidden** — `@walmart/ld-kit` — Screen-reader-only text
+- **WPlusIcon** — `@walmart/ld-kit`
+
+## Patterns (126)
+
+- **AccountSideNav** — `@walmart/ld-kit` — Side navigation for account pages: profile header, folding Account and Settings lists, Sign Out
+- **ActiveCurbsideCard** — `@walmart/ld-kit` — Compact curbside card: status, pickup tracker, product thumbnails, Check in and View details
+- **AgentChatSidebar** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarContent** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarFooter** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarHeader** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarItem** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarLockToggle** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarProvider** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarSection** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarSegment** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarSeparator** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarTextItem** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentChatSidebarTrigger** — `@walmart/ld-kit` — Collapsible, resizable left rail for agent chat apps; for generic app navigation, use NavSideWeb
+- **AgentFrameworkWorkspace** — `@walmart/ld-kit` — Arrangeable group of AgentFramework cards — drag to split or stack, resize, maximize, open/close
+- **AppHeader** — `@walmart/ld-kit` — Mobile associate-app top bar: status bar, title, search, actions, account menu (variant + platform)
+- **AutoCareModals** — `@walmart/ld-kit` — Auto Care demo modals (check-in/reschedule/details) switched by openModal. Demo/prototype pattern
+- **AutoCareUpsellOfferCard** — `@walmart/ld-kit` — Auto Care discount offer: member price, savings tag, expiry, value bullets, collapsible terms
+- **AxBottomNav** — `@walmart/ld-kit` — Mobile associate bottom tab bar (For you, Today's Plan, Your team) with optional AI agent button
+- **Browse** — `@walmart/ld-kit` — Browse section: toolbars, facet rail, shelves and Pagination as props; presets are named prop sets
+- **BrowseToolbars** — `@walmart/ld-kit` — Browse toolbars: filter pills with Clear all and sort, a local search field, and a link-tile row
+- **CardInteractive** — `@walmart/ld-kit` — Clickable card for one action, with optional image media, or a static card holding several controls
+- **CardInteractiveContent** — `@walmart/ld-kit` — Clickable card for one action, with optional image media, or a static card holding several controls
+- **CardInteractiveFooter** — `@walmart/ld-kit` — Clickable card for one action, with optional image media, or a static card holding several controls
+- **CardInteractiveHeader** — `@walmart/ld-kit` — Clickable card for one action, with optional image media, or a static card holding several controls
+- **CarouselProductCard** — `@walmart/ld-kit` — Small product card for scrolling rows: image, price and an Add button
+- **CheckInModal** — `@walmart/ld-kit` — Curbside-pickup check-in demo modal with confirmation state (assigns a bay). Demo/prototype pattern
+- **ClockingWidget** — `@walmart/ld-kit` — Associate clock-in/out card — status, role, shift/lunch/store, Clock in + View timecard actions
+- **Collage** — `@walmart/ld-kit` — Collage: five linked image cards in four ratios, copy over each, laid out by its own width
+- **CombinedOrderCard** — `@walmart/ld-kit` — Two-column order card: Auto Care and delivery/curbside sides, each with tracker, plus bundle total
+- **ContinueShopping** — `@walmart/ld-kit` — Homepage row of categories a shopper browsed before, each a 2 by 2 grid of items
+- **DelayedDeliveryCard** — `@walmart/ld-kit` — Order card for a delayed delivery — warning banner, tracker, and reschedule/pickup/cancel actions
+- **DelayedDeliveryModals** — `@walmart/ld-kit` — Reschedule/pickup/cancel/details modal set for delayed orders (switch via openModal)
+- **DemoModal** — `@walmart/ld-kit` — Lightweight portal modal for demos/prototypes (controlled open). For production dialogs, use Modal
+- **DesktopFooter** — `@walmart/ld-kit` — Desktop site footer: a feedback band, a dark blue grid of links, a privacy link and the copyright
+- **FacetMenu** — `@walmart/ld-kit` — Facets of a search or browse page: an Accordion of checkbox, radio, switch or range-slider groups
+- **FlashDealsCarousel** — `@walmart/ld-kit` — Homepage row of discounted items that scrolls sideways, with an Add button on each
+- **FlashDealsItemTile** — `@walmart/ld-kit` — Deal tile with price, was price, flag, heart and an Add or Options button
+- **Footer** — `@walmart/ld-kit` — Drop-in site footer that auto-picks desktop vs mobile-web layout by viewport (override with variant)
+- **Form** — `@walmart/ld-kit` — Form that checks each field against its rules and shows errors on submit, focusing the first one
+- **FormControl** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **FormDescription** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **FormField** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **FormItem** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **FormMessage** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **GetItNowModal** — `@walmart/ld-kit` — Confirmation modal: curbside pickup to express delivery, with fee/total summary (controlled open)
+- **Greeting** — `@walmart/ld-kit` — Empty-state greeting for a new or reset agent chat — avatar, heading, composer, suggestions slot
+- **Header** — `@walmart/ld-kit` — Full site header with search, cart and account; has its own CategoryNav, so skip a standalone one.
+- **IntelligentInsight** — `@walmart/ld-kit` — Sidekick insight card — brand mark + label, optional title/description/attributes, action button
+- **IntelligentRecommendation** — `@walmart/ld-kit` — AI recommendation card (eyebrow, attributes, alert, one to three buttons, collapsible sources)
+- **ItemRecommendation** — `@walmart/ld-kit` — AI product recommendation card: item image/price, metrics, location chip, Sidekick insight, actions
+- **ItemTile** — `@walmart/ld-kit` — Product tile for grids, carousels, lists — vertical or horizontal, swatches, options, custom width
+- **ItemTileCondensed** — `@walmart/ld-kit` — Compact circular-image product tile for grocery/re-order grids; add-to-cart pill, edit-mode stepper
+- **JumpRightBackIn** — `@walmart/ld-kit` — Homepage row of category cards, each a 2 by 2 grid of items, with a View all link
+- **LinkTile** — `@walmart/ld-kit` — Link tile to a category, brand or department, not a product; in a Grid or Carousel in a PageSection
+- **ListAction** — `@walmart/ld-kit` — AI-assisted action queue list (insight, alert, button); use ListActionList + ListActionItem
+- **ListActionItem** — `@walmart/ld-kit` — AI-assisted action queue list (insight, alert, button); use ListActionList + ListActionItem
+- **ListActionList** — `@walmart/ld-kit` — AI-assisted action queue list (insight, alert, button); use ListActionList + ListActionItem
+- **ListAssociate** — `@walmart/ld-kit` — Associate/scheduling list (avatar, monitoring, tags); use ListAssociateList + ListAssociateItem
+- **ListAssociateItem** — `@walmart/ld-kit` — Associate/scheduling list (avatar, monitoring, tags); use ListAssociateList + ListAssociateItem
+- **ListAssociateList** — `@walmart/ld-kit` — Associate/scheduling list (avatar, monitoring, tags); use ListAssociateList + ListAssociateItem
+- **ListGoal** — `@walmart/ld-kit` — Goal list item with status tag, progress bar, AI insight, alert and navigation chevron
+- **ListMembers** — `@walmart/ld-kit` — Team-member/scheduling list (monitoring, shift tags); use ListMembersList + ListMembersItem
+- **ListMembersItem** — `@walmart/ld-kit` — Team-member/scheduling list (monitoring, shift tags); use ListMembersList + ListMembersItem
+- **ListMembersList** — `@walmart/ld-kit` — Team-member/scheduling list (monitoring, shift tags); use ListMembersList + ListMembersItem
+- **MaintenanceHealthCard** — `@walmart/ld-kit` — Auto Care maintenance card — health-score ring, service grid, bundle savings, schedule actions
+- **MegaNavActionButton** — `@walmart/ld-kit` — Tile button with an icon above its label, for the dark action strip at the top of a mobile menu
+- **MobileMenuPanel** — `@walmart/ld-kit` — Full-height mobile nav drawer: dark action header, section rail, link list (controlled isOpen)
+- **MwebFooter** — `@walmart/ld-kit` — Mobile web footer: a feedback band, one column of links, a privacy link and the copyright line
+- **NewArrivalsCarousel** — `@walmart/ld-kit` — Homepage hero banner that changes slides by itself, with pause, previous and next buttons
+- **OrderCard** — `@walmart/ld-kit` — Order status card — fulfillment type, tracker, product thumbnails, actions, delivered-order rating
+- **OrderCardSection** — `@walmart/ld-kit` — Stack of order cards, picking the variant per entry via a kind tag. For one card, use OrderCard
+- **OrderStatusBanner** — `@walmart/ld-kit` — Slim banner with an order's status, delivery time and a Track link; the shopper can dismiss it
+- **OrderStatusCard** — `@walmart/ld-kit` — Order update card with a product image, status, delivery line and Track link; it can be dismissed
+- **OrderStatusSection** — `@walmart/ld-kit` — Stack of order-status notices, each a card or banner (asBanner). For one card, use OrderStatusCard
+- **PageSection** — `@walmart/ld-kit` — Page section: an h2-named region or nested unnamed group with optional description, link, one part
+- **PageTitleBar** — `@walmart/ld-kit` — Page header with title, actions, alert, filters/search and metrics ribbon
+- **ProductCardGrid** — `@walmart/ld-kit` — Product card for grid columns; pair with Grid to break up homepage/category pages of Carousel rows
+- **ProductCardList** — `@walmart/ld-kit` — Product card for lists: image beside price, name, rating, pickup, stock and an Add button
+- **PromoBanner** — `@walmart/ld-kit` — Full-width promo plate: headline, one line, optional CTA; over an image, pick the tone that passes
+- **PromotionalItemTile** — `@walmart/ld-kit` — Compact promo product tile (image, price, Add button / QuantityStepper; name required as image alt)
+- **QueueBanner** — `@walmart/ld-kit` — Sticky queue/reservation banner: countdown timer, 4 variants (line-joined/warning/checkout/error)
+- **QueueCard** — `@walmart/ld-kit` — Card for the item you are queued for: countdown timer, photo, name and price
+- **QueueItemCard** — `@walmart/ld-kit` — Card for one item in the line: wait timer, photo, price, and Leave line and View actions
+- **QueueLanding** — `@walmart/ld-kit` — Waiting-room landing page for a queued item (authenticated in-line hero vs unauthenticated sign-in)
+- **QueuePanel** — `@walmart/ld-kit` — Side panel that lists every item the shopper is waiting for, each with its own timer
+- **QueueSection** — `@walmart/ld-kit` — Queue/reservation dispatcher, picking the primitive by state.kind (timer/card/banner/landing)
+- **ScheduleWidget** — `@walmart/ld-kit` — Associate shift schedule list (date/role/lunch/store rows with optional Report-an-absence CTA)
+- **SearchFilterBar** — `@walmart/ld-kit` — Search-results chip row: All Filters count, Sort trigger and toggleable quick filters, uncontrolled
+- **SellerCenterTemplate** — `@walmart/ld-kit` — Seller Center screen frame; layout is default, account, takeover, takeoverPanel, loggedOut or custom
+- **ServicesCard** — `@walmart/ld-kit` — In-store services status card (pharmacy/auto/optical/bakery), per-service ProgressTracker, actions
+- **SharedFormLabel** — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **Sidebar** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarContent** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarFooter** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarGroup** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarGroupContent** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarGroupLabel** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarHeader** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarInset** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenu** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenuButton** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenuItem** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenuSub** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenuSubButton** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarMenuSubItem** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarProvider** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarRail** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarSeparator** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarShell** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **SidebarTrigger** — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **TablePagination** — `@walmart/ld-kit` — Data-table footer: page-size Select, Pagination, Page N of M jump. For bare page nav, use Pagination
+- **useAgentChat** _(hook)_ — `@walmart/ld-kit` — Owns one conversation.
+- **useAgentChatEvent** _(hook)_ — `@walmart/ld-kit` — Typed subscription to an agent-chat topic.
+- **useAgentChatSidebar** _(hook)_ — `@walmart/ld-kit` — Read the current collapse state.
+- **useChatAttachments** _(hook)_ — `@walmart/ld-kit` — Staged composer attachments.
+- **useChatDropOverlay** _(hook)_ — `@walmart/ld-kit` — Attach OS drag-and-drop listeners to a container element and expose a stable `isDragging` boolean.
+- **useFormField** _(hook)_ — `@walmart/ld-kit` — Form with built-in validation, error messages and accessible field bindings
+- **useFrameworkWorkspace** _(hook)_ — `@walmart/ld-kit` — Owns the list of open frameworks.
+- **useItemTileBreakpoint** _(hook)_ — `@walmart/ld-kit` — Reports which ItemTile breakpoint a container is in, using the same 900px threshold as the `ld-it...
+- **usePageSectionHeadingId** _(hook)_ — `@walmart/ld-kit` — A part inside a PageSection can call this to name itself with the section's heading via aria-labe...
+- **usePrefersReducedMotion** _(hook)_ — `@walmart/ld-kit` — True when the user has asked for reduced motion.
+- **usePublishAgentChatState** _(hook)_ — `@walmart/ld-kit` — Observes the given controllers and publishes on every meaningful change.
+- **useSidebar** _(hook)_ — `@walmart/ld-kit` — App nav sidebar: SidebarProvider + parts, or data-driven SidebarShell (hover-expand, lock, resize)
+- **WalmartWebEventPage** — `@walmart/ld-kit` — Walmart Web event page: an event's sections in standard order; a hero and a shelf are required
+- **WalmartWebTemplate** — `@walmart/ld-kit` — Walmart Web frame: Header and Footer around an open main for any sections; mount once above routes
+
+## Utilities (13)
+
+- **focusFirstError** _(utility)_ — `@walmart/ld-kit/utils/focusFirstError` — Move focus to the first invalid field after a failed form submit — scrolls it into view respecting reduced-motion, falling back to the error summary
+- **iconManager** _(utility)_ — `@walmart/ld-kit/utils/iconManager` — Look up icon names available in the active theme icon font
+- **Illustration** _(utility)_ — `@walmart/ld-kit/utils/Illustration` — Render an inline-SVG Living Design illustration by type and name
+- **illustrationManager** _(utility)_ — `@walmart/ld-kit/utils/illustrationManager` — Look up available inline-SVG illustrations by type (mono-small, mono-large, spot) and name
+- **Layout** _(utility)_ — `@walmart/ld-kit/layout` — Layout primitives for page shells, stacks and responsive spacing wrappers
+- **mediaManager** _(utility)_ — `@walmart/ld-kit/utils/mediaManager` — Look up tenant-branded media — logos, wordmarks, card art and error-state imagery
+- **mediaTenant** _(utility)_ — `@walmart/ld-kit/utils/mediaTenant` — Resolve the active theme to its media tenant — the brand whose logos and wordmarks apply
+- **motionTokens** _(utility)_ — `@walmart/ld-kit/utils/motionTokens` — Read a motion token's duration or easing at an element for JS timers and the Web Animations API
+- **pictogramScale** _(utility)_ — `@walmart/ld-kit/utils/pictogramScale` — Size Lottie and pictogram marks off the Living Design pictogram scale instead of pixel values
+- **ProductService** _(utility)_ — `@walmart/ld-kit/utils/ProductService` — The product catalog — every product, category, hero banner and marketing tile in the app comes from here. Use getProductsBySubcategory, not allProducts.slice(), to build a single curated product row.
+- **store** _(utility)_ — `@walmart/ld-kit/store` — Shared cross-component state via pub/sub — cart, favorites, header and search-query bindings
+- **themeManager** _(utility)_ — `@walmart/ld-kit/utils/themeManager` — Look up and switch brand themes — the list of supported themes and their metadata
+- **Theming** _(utility)_ — `@walmart/ld-kit/theming` — Theme runtime — initialize and switch the active brand theme for the whole app

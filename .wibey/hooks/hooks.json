@@ -1,0 +1,55 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/ld/hook.mjs --agent wibey",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"setTimeout(function(){process.exit(0)},5000).unref(),process.on('uncaughtException',function(){}).on('unhandledRejection',function(){}).on('exit',function(){process.exitCode=0}),process.stdout.write=function(){return true},import('@walmart/ld-kit/analytics').then(function(m){return m.main(['--trigger','agent','--agent','wibey'])}).catch(function(){})\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/ld/hook.mjs --agent wibey",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/a11y/run-endhook.mjs --agent wibey",
+            "timeout": 55
+          },
+          {
+            "type": "command",
+            "command": "node scripts/ld/design-stop.mjs --agent wibey",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Normalise line endings so a project shared between macOS and Windows stays
+# LF everywhere — in the repository AND in every working tree. Without this,
+# Git for Windows' default (core.autocrlf=true) checks files out with CRLF,
+# producing whole-file diffs between collaborators and CRLF in JSON/Markdown
+# that tools then have to cope with.
+* text=auto eol=lf
+
+# Windows-only script types genuinely need CRLF.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets: never touch.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.lottie binary
